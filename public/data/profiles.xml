@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<profiles>
+
+  <profile>
+    <name>Rodz Harvey D. Licayan</name>
+    <about>
+      A creative and forward-thinking IT manager with a strong passion for technology, programming, and innovation.
+      Highly motivated and always eager to learn, Rodz enjoys building new projects, solving technical problems,
+      and exploring systems that make life more efficient.
+      Known for being a reliable team player with a positive attitude, strong work ethic,
+      and continuous drive for self-development.
+    </about>
+
+    <picture>/images/rodz.jpg</picture>
+
+    <skills>
+      <skill>Web Design & Development</skill>
+      <skill>Programming & Problem-Solving</skill>
+      <skill>Communication & Teamwork</skill>
+      <skill>System Administration & Networking</skill>
+      <skill>Creative Thinking & Project Planning</skill>
+    </skills>
+
+    <interests>
+      <interest>PC & Mobile Games</interest>
+      <interest>Motorcycles</interest>
+      <interest>Learning new technologies</interest>
+      <interest>Movies & entertainment</interest>
+      <interest>Building projects & experimenting with apps</interest>
+    </interests>
+
+    <experience>
+      IT Manager — Current Role
+    </experience>
+
+    <education>
+      <school>Cebu Technological University – Argao (CTU-Argao) — 2023–Present</school>
+      <school>Boljoon National High School — 2017–2023</school>
+      <school>Boljoon Elementary School — 2010–2017</school>
+    </education>
+
+    <projects>
+      <project>Task Management Web App</project>
+      <project>Green Hub Application</project>
+      <project>Calculator Web App</project>
+      <project>Database Projects</project>
+    </projects>
+
+  </profile>
+
+  <profile>
+    <name>Ira Mae T. Gonzaga</name>
+    <about>
+      A dedicated and passionate IT student who enjoys solving problems, creating digital solutions, and continuously improving technical and creative skills.
+      Motivated, hardworking, and eager to learn new technologies to support future career growth in the IT field.
+    </about>
+
+    <picture>/images/ira.jpg</picture>
+
+    <skills>
+      <skill>UI/UX Awareness</skill>
+      <skill>Communication & Team Collaboration</skill>
+      <skill>Problem-Solving</skill>
+    </skills>
+
+    <interests>
+      <interest>Watching K-dramas</interest>
+      <interest>Online & Outdoor Games</interest>
+      <interest>Reading Wattpad Stories</interest>
+      <interest>Exploring new technologies</interest>
+    </interests>
+
+    <experience>
+      IT Department Summer Job — Municipal Office
+    </experience>
+
+    <education>
+      <school>Tuba Elementary School — 2010–2017</school>
+      <school>Casay National High School — 2017–2023</school>
+      <school>Cebu Technological University (CTU) — 2023–Present</school>
+    </education>
+
+    <projects>
+      <project>RushCart Website</project>
+      <project>Budget Tracker</project>
+    </projects>
+
+  </profile>
+
+</profiles>
