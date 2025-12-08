@@ -9,7 +9,7 @@ const theme = createTheme({
   shape: { borderRadius: 16 },
 });
 
-ReactDOM.createRoot(document.getElementById("root")).render(
+ReactDOM.createRoot(document.getElementById("licayan")).render(
   <ThemeProvider theme={theme}>
     <CssBaseline />
     <App />
