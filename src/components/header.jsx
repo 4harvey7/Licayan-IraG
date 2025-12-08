@@ -1,4 +1,4 @@
-import React from "react";
+
 import Logo from '../assets/react.svg';
 import { AppBar, Toolbar, Typography, Button, Avatar } from "@mui/material";
 

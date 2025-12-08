@@ -21,7 +21,7 @@ export default function LoginSignup() {
   };
 
   return (
-    <Container id="loginsignup" maxWidth="lg" sx={{ mt: 5 }}>
+    <Container id="loginsignup" maxWidth="lg" sx={{ mt: 5 , height: '80vh', display: 'flex', alignItems: 'center' }}>
       <Box
         sx={{
           display: "flex",
